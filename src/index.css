@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-olive: #7B8337;
+  --color-brand-olive-light: #8F9654;
+  --color-brand-olive-dark: #676E2C;
+
+  --color-brand-gold: #F7C95C;
+  --color-brand-gold-light: #F9D786;
+  --color-brand-gold-dark: #F5BD3B;
+
+  --color-brand-terracotta: #E07C54;
+  --color-brand-terracotta-light: #E89676;
+  --color-brand-terracotta-dark: #D86539;
+
+  /* Service Card Colors */
+  --color-service-blue: #5B7C99;
+  --color-service-purple: #8B7FA8;
+  --color-service-orange: #E89A3C;
+  --color-service-cream: #F5EFE6;
+
+  /* Cream Shades */
+  --color-cream-light: #FAF7F2;
+  --color-cream: #F5EFE6;
+  --color-cream-dark: #EDE4D3;
+
+  /* Brown/Tan for headings */
+  --color-brown-tan: #8B7355;
+
+  /* Font Families */
+  --font-family-sans: Poppins, system-ui, sans-serif;
+  --font-family-heading: Poppins, system-ui, sans-serif;
+  --font-family-body: Inter, system-ui, sans-serif;
+
+  /* Radius */
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+}
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Poppins, system-ui, sans-serif;
+  }
+}
